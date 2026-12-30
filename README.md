@@ -1,15 +1,23 @@
-#************************************************
+print("==== Student Marks System ====")
 
-print("==== student marks system ==== ")
+name = input("Enter the student name: ")
 
-name = input("enter the student name")
+try:
+    # Marks ko number (float) mein convert karna zaroori hai
+    marks = float(input("Enter the student marks (out of 100): "))
 
-marks = input("enter the student marks")
-  
-print("student name is ",name ,"marks is ", marks)
-
-
-
+    if marks < 0 or marks > 100:
+        print("Error: Marks 0 se 100 ke beech hone chahiye!")
+    else:
+        # Grade aur Status decide karna
+        if marks >= 90:
+            grade = "A+"
+            status = "Pass"
+        elif marks >= 75:
+            grade = "A"
+            status = "Pass"
+        elif marks >= 60:
+            grade = "B"
 
 
 

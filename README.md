@@ -15,7 +15,7 @@ try:
             status = "Pass"
         elif marks >= 75:
             grade = "A"
-            status = "Pass"
+            status = "Pass"ghjghjghjghjf
         elif marks >= 60:
             grade = "B"
            status = "Pass"

@@ -18,7 +18,23 @@ try:
             status = "Pass"
         elif marks >= 60:
             grade = "B"
+           status = "Pass"
+        elif marks >= 40:
+            grade = "C"
+            status = "Pass"
+        else:
+            grade = "F"
+            status = "Fail"
 
+        # Clean output formatting (f-string)
+        print("\n--- Result ---")
+        print(f"Student Name : {name}")
+        print(f"Marks        : {marks}/100")
+        print(f"Grade        : {grade}")
+        print(f"Status       : {status}")
+
+except ValueError:
+    print("Error: Kripya marks mein sirf numbers hi daalein!")
 
 
  

@@ -11,9 +11,13 @@ try:
     else:
         # Grade aur Status decide karna
         if marks >= 90:
-            grade = "A+"sdfg
+            grade = "A+"sdf
             status = "Pass"
-            sstrstet
+            
+        elif marks >= 75:
+            grade = "A"
+            status = "Pass"
+        elif marks >= 60:
             grade = "B"
            status = "Pass"
         elif marks >= 40:

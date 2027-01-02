@@ -11,7 +11,7 @@ try:
     else:
         # Grade aur Status decide karna
         if marks >= 90:
-            grade = "A+"sdf
+            grade = "A+"
             status = "Pass"
             
         elif marks >= 75:
@@ -36,19 +36,7 @@ try:
 
 except ValueError:
     print("Error: Kripya marks mein sirf numbers hi daalein!")x
-        elif marks >= 75:
-            grade = "A"
-            status = "Pass"pooiiu5ty
-            jjcmkl7844
-        elif marks >= 60:
-        elif marks >= 75:
-            grade = "A"
-            status = "Pass"
-        elif marks >= 60:
-        elif marks >= 75:
-            grade = "A"
-            status = "Pass"
-        elif marks >= 60:
+        
 
 
  

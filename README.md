@@ -11,7 +11,7 @@ try:
     else:
         # Grade aur Status decide karna
         if marks >= 90:
-            grade = "A+"
+            grade = "A+"sd
             status = "Pass"
         elif marks >= 75:
             grade = "A"

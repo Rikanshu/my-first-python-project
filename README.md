@@ -13,10 +13,7 @@ try:
         if marks >= 90:
             grade = "A+"sdfg
             status = "Pass"
-        elif marks >= 75:
-            grade = "A"
-            status = "Pass"
-        elif marks >= 60:
+            sstrstet
             grade = "B"
            status = "Pass"
         elif marks >= 40:

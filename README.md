@@ -35,7 +35,20 @@ try:
         print(f"Status       : {status}")
 
 except ValueError:
-    print("Error: Kripya marks mein sirf numbers hi daalein!")
+    print("Error: Kripya marks mein sirf numbers hi daalein!")x
+        elif marks >= 75:
+            grade = "A"
+            status = "Pass"pooiiu5ty
+            jjcmkl7844
+        elif marks >= 60:
+        elif marks >= 75:
+            grade = "A"
+            status = "Pass"
+        elif marks >= 60:
+        elif marks >= 75:
+            grade = "A"
+            status = "Pass"
+        elif marks >= 60:
 
 
  
